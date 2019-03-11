@@ -1,16 +1,28 @@
 # Welcome to the Food-Desert wiki!
-
+<a id='Table_of_Contents'></a> 
 Table of Contents
 -----------------
 [Project_Definition_and_Scope](#Project_Definition_and_Scope)
+* [Goals](#Goals)
+* [General Requirements](#GeneralRequirements)
+   + [Data](#Data)
+   + [Interface](#Interface)
+* [Minimal Viable Product Requirements](#MinimalViableProductRequirements)
+* [Constraints](#Constraints)
 
-## Project Definition and Scope
+[Planning and Engineering](#PlanningAndEngineering)
+* [Trello_Board_Organization](#TrelloBoardOrganization)
+* [Communication and Work Tracking](#communication-and-work-tracking)
+* [Roles](#Roles)
+
+
 <a id='Project_Definition_and_Scope'></a>
-[Table of Contents](#Table_of_Contents)
+## Project Definition and Scope
 
 Provide a visual representation of the number of groceries in various areas of Davidson County, TN, along with an overlaid visual representation of income levels in various areas of Davidson County, TN.
 
 
+<a id='Goals'></a>
 ### Goals, In Other Words, So What?
 
 
@@ -23,10 +35,11 @@ Provide a visual representation of the number of groceries in various areas of D
 *   Empower citizens to request assistance
 
 
+<a id='GeneralRequirements'></a>
 ### General Requirements
 
 
-
+<a id='Data'></a>
 *   **Data**
     *   **Food Desert classification**
         *   See CPS Food Security variable definitions https://docs.google.com/spreadsheets/d/1HIipblb2gqdqAL_HY3J_bJijA2CpBzOYoT0Ct9xxpk8/edit?usp=sharing
@@ -66,6 +79,7 @@ Provide a visual representation of the number of groceries in various areas of D
             *   Vehicle access
             *   Marriage status
             *   etc
+<a id='Interface'></a>
 *   **Interface**
     *   The interface to data will primarily be a map data visualization
     *   The map will support filtering by grocery and income level characteristics
@@ -73,6 +87,7 @@ Provide a visual representation of the number of groceries in various areas of D
     *   The interface will support the entry of an address to determine census tract
 
 
+<a id='MinimalViableProductRequirements'></a>
 ### Minimal Viable Product Requirements
 
 
@@ -82,6 +97,7 @@ Provide a visual representation of the number of groceries in various areas of D
 3. Income Level Information
 
 
+<a id='Constraints'></a>
 ### Constraints
 
 
@@ -93,10 +109,13 @@ Provide a visual representation of the number of groceries in various areas of D
 
 _This is version one of this project, future versions may have relaxed constraints and/or additional data requirements._
 
+[Table_of_Contents](#Table_of_Contents)
 
+<a id='PlanningAndEngineering'></a>
 ## Planning and Engineering
 
 
+<a id='CommunicationAndWorkTracking'></a>
 ### Communication and Work Tracking
 
 
@@ -106,6 +125,7 @@ _This is version one of this project, future versions may have relaxed constrain
 *   Code will be stored in the (code-for-nashville?) github organization, repository TBD. Currently in [https://github.com/wduffee/food-desert-data-project.](https://github.com/wduffee/food-desert-data-project.)
 
 
+<a id='TrelloBoardOrganization'></a>
 ### Trello Board Organization
 
 
@@ -127,6 +147,7 @@ _This is version one of this project, future versions may have relaxed constrain
     *   User Story: Card to help define the outcomes of the project's goals and make sure they are met.
 
 
+<a id='Roles'></a>
 ### Roles
 
 
@@ -135,3 +156,6 @@ _This is version one of this project, future versions may have relaxed constrain
 *   However, to facilitate organizational best practices, the following roles are assigned:
     *   Product Owner: Asia Carter
     *   Program Manager: Wesley Duffee-Braun
+
+[Table_of_Contents](#Table_of_Contents)
+
