@@ -1,6 +1,6 @@
 # Research About Food Deserts / Food Insecurity
 
-[Home](https://github.com/upandacross/Food-Desert/wiki/Food-Desert-Research)
+[Food Desert Wiki Home](https://github.com/upandacross/Food-Desert/wiki)
 
 ## USDA
 
