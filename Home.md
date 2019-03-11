@@ -15,6 +15,7 @@ Table of Contents
 * [Communication and Work Tracking](#communication-and-work-tracking)
 * [Roles](#Roles)
 
+[Research](https://github.com/upandacross/Food-Desert/wiki/Food-Desert-Research)
 
 <a id='Project_Definition_and_Scope'></a>
 ## Project Definition and Scope
