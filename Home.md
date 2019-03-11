@@ -1,6 +1,12 @@
 # Welcome to the Food-Desert wiki!
 
+Table of Contents
+-----------------
+[Project_Definition_and_Scope](#Project_Definition_and_Scope)
+
 ## Project Definition and Scope
+<a id='Project_Definition_and_Scope'></a>
+[Table of Contents](#Table_of_Contents)
 
 Provide a visual representation of the number of groceries in various areas of Davidson County, TN, along with an overlaid visual representation of income levels in various areas of Davidson County, TN.
 
