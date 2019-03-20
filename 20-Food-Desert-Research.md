@@ -12,7 +12,7 @@ Table of Contents
 * [Census Population Survey (CPS), Food Insecurity Supplement, Data Description - Download pdf](https://goo.gl/kzYXar)
 * [Statistical Supplement to Household Food Security in US 2017 - view pdf](https://drive.google.com/open?id=1K6qpa1T9qFIkKa6m9B4xJAEXDj3leDm7)
 * [Dynamics of Poverty and Food Sufficiency - view pdf](https://drive.google.com/open?id=1rtMeLra4Us_RlpaVlYEwt68E6Eod5Lj5)
-* [Household Food Security in the US 2017](https://drive.google.com/open?id=1gKOzp7u9X0l2hT-UwBC1QIELHOZcysu6)
+* [Household Food Security in the US 2017 - view pdf](https://drive.google.com/open?id=1gKOzp7u9X0l2hT-UwBC1QIELHOZcysu6)
 
 [Other Organizations](#OtherOrganizations)
 
