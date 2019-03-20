@@ -9,7 +9,8 @@ Table of Contents
 
 [US Census](#USCensus)
 
-* [Census Population Survey, Food Insecurity Supplement, Data Description - Download pdf](https://goo.gl/kzYXar)
+* [Census Population Survey (CPS), Food Insecurity Supplement, Data Description - Download pdf](https://goo.gl/kzYXar)
+* [Statistical Supplement to Household Food Security in US 2017 - pdf download](https://drive.google.com/open?id=1K6qpa1T9qFIkKa6m9B4xJAEXDj3leDm7)
 
 [Other Organizations](#OtherOrganizations)
 
