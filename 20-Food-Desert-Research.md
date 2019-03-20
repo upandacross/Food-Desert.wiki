@@ -6,6 +6,8 @@ Table of Contents
 
 [US Census](#USCensus)
 
+* [Census Population Survey, Food Insecurity Supplement, Data Description](https://goo.gl/kzYXar)
+
 [Other Organizations](#OtherOrganizations)
 
 [Return to Food Desert Wiki Home](https://github.com/upandacross/Food-Desert/wiki)
