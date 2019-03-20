@@ -10,6 +10,8 @@ Table of Contents
 * [Minimal Viable Product Requirements](#MinimalViableProductRequirements)
 * [Constraints](#Constraints)
 
+[Return to Food Desert Wiki Home](https://github.com/upandacross/Food-Desert/wiki)
+
 [Planning and Engineering](#PlanningAndEngineering)
 * [Trello_Board_Organization](#TrelloBoardOrganization)
 * [Communication and Work Tracking](#communication-and-work-tracking)
