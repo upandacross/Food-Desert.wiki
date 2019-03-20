@@ -4,6 +4,9 @@ Table of Contents
 -----------------
 [USDA](#USDA)
 
+* [Food Security Atlas Data - web site](https://goo.gl/HLSbm3)
+* [Food Security Atlas Interactive Map](https://www.ers.usda.gov/data-products/food-access-research-atlas/go-to-the-atlas/)
+
 [US Census](#USCensus)
 
 * [Census Population Survey, Food Insecurity Supplement, Data Description - Download pdf](https://goo.gl/kzYXar)
