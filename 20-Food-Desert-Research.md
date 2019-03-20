@@ -6,7 +6,7 @@ Table of Contents
 
 [US Census](#USCensus)
 
-* [Census Population Survey, Food Insecurity Supplement, Data Description](https://goo.gl/kzYXar)
+* [Census Population Survey, Food Insecurity Supplement, Data Description - Download pdf](https://goo.gl/kzYXar)
 
 [Other Organizations](#OtherOrganizations)
 
