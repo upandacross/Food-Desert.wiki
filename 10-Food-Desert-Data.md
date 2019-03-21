@@ -4,8 +4,8 @@ Table of Contents
 -----------------
 [USDA](#USDA)
 * [Food Security Atlas Interactive Map - access to map with county download option](https://www.ers.usda.gov/data-products/food-access-research-atlas/go-to-the-atlas/)
-* [Food Environment Atlas Data Download - August 2015 data](https://www.ers.usda.gov/webdocs/DataFiles/80526/August2015.xls?v=0)
 * [USDA Food Environment Atlas - access to map with county download option](https://www.ers.usda.gov/data-products/food-environment-atlas)
+* [Food Environment Atlas Data Download - August 2015 data](https://www.ers.usda.gov/webdocs/DataFiles/80526/August2015.xls?v=0)
 
 [US Census](#USCensus)
 
