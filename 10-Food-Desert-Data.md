@@ -3,6 +3,7 @@
 Table of Contents
 -----------------
 [USDA](#USDA)
+* [Food Security Atlas Interactive Map - access to map with county download option](https://www.ers.usda.gov/data-products/food-access-research-atlas/go-to-the-atlas/)
 * [USDA Food Environment Atlas - access to map with county download option](https://www.ers.usda.gov/data-products/food-environment-atlas)
 
 [US Census](#USCensus)
