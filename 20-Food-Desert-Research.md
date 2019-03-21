@@ -6,7 +6,8 @@ Table of Contents
 
 * [Food Security Atlas Data - web site](https://goo.gl/HLSbm3)
 * [Food Security Atlas Interactive Map](https://www.ers.usda.gov/data-products/food-access-research-atlas/go-to-the-atlas/)
-* [USDA Food Desert Initiative and Map]()
+* [USDA Food Environment Atlas - access to map](https://www.ers.usda.gov/data-products/food-environment-atlas)
+* [Low-Income and Low-Supermarket-Access Census Tracts, 2010-2015 - view pdf](https://www.ers.usda.gov/webdocs/publications/82101/eib165_summary.pdf?v=0)
 
 [US Census](#USCensus)
 
