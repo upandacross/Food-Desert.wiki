@@ -6,6 +6,7 @@ Table of Contents
 
 * [Food Security Atlas Data - web site](https://goo.gl/HLSbm3)
 * [Food Security Atlas Interactive Map](https://www.ers.usda.gov/data-products/food-access-research-atlas/go-to-the-atlas/)
+* [USDA Food Desert Initiative and Map]()
 
 [US Census](#USCensus)
 
@@ -15,6 +16,7 @@ Table of Contents
 * [Household Food Security in the US 2017 - view pdf](https://drive.google.com/open?id=1gKOzp7u9X0l2hT-UwBC1QIELHOZcysu6)
 
 [Other Organizations](#OtherOrganizations)
+* [HHS Healthy Food Financing Initiative](https://www.acf.hhs.gov/ocs/programs/community-economic-development/healthy-food-financing)
 
 [Return to Food Desert Wiki Home](https://github.com/upandacross/Food-Desert/wiki)
 
